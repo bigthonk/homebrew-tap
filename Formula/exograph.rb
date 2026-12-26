@@ -1,30 +1,30 @@
-# Written by packaging/homebrew/formula.sh in bigthonk/exograph for v0.1.0. Edits here
+# Written by packaging/homebrew/formula.sh in bigthonk/exograph for v0.2.0. Edits here
 # are replaced at the next release.
 class Exograph < Formula
   desc "Memory server for AI assistants: Markdown notes in git, served over MCP"
   homepage "https://github.com/bigthonk/exograph"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/bigthonk/exograph/releases/download/v0.1.0/exograph-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1098bc9e50a0a930fcf35e3786a02d07c69dcb6e16c4c81396ccb326263c3de6"
+      url "https://github.com/bigthonk/exograph/releases/download/v0.2.0/exograph-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "bc84c97a5135f7ce79ce3d62b365959378925585377afd13f16278f86a84ef54"
     end
     on_intel do
-      url "https://github.com/bigthonk/exograph/releases/download/v0.1.0/exograph-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f01d6f0fd0a94c855cb789bb55043c664baad8064a4391dc0ca71c5c330994b6"
+      url "https://github.com/bigthonk/exograph/releases/download/v0.2.0/exograph-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ebdbdcb649102e2ba778ed89f19f5b0e30ede979d807ece3b9a329c2c1ec0b48"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bigthonk/exograph/releases/download/v0.1.0/exograph-v0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9f8dff0eeda3a7327efcca5defef4f17df3fd4b5c52e0bbba97a9e30a1ee843e"
+      url "https://github.com/bigthonk/exograph/releases/download/v0.2.0/exograph-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "7da833cbf4428f2d775a7babfe6559bb4851dc2469415ce0ed03436907224696"
     end
     on_intel do
-      url "https://github.com/bigthonk/exograph/releases/download/v0.1.0/exograph-v0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "818dbeb7da3e01b9429b8432844cfff0cabf5f85afd4a42a1b214e3672bdadd0"
+      url "https://github.com/bigthonk/exograph/releases/download/v0.2.0/exograph-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "974fba975a29afad9602c57919a2bbd87aadfc5ef4881067138653bc2bb8225e"
     end
   end
 
